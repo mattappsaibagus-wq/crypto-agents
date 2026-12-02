@@ -1,23 +1,14 @@
 {
-  "timestamp": "2026-12-01T11:38:52+09:00",
+  "timestamp": "2026-12-02T12:05:38+09:00",
   "cards": [
     {
-      "coin": "SOL",
+      "coin": "BTC",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.147",
-        "**Signals:** 1 | **DD score:** 0.45",
-        "**Status:** on your watchlist",
+        "**Score:** 0.128",
+        "**Signals:** 1 | **DD score:** 0.3",
+        "**Status:** already in your holdings",
         "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "EUL",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.117",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +23.5%; volume 7.3x normal; momentum + volume confirmed"
       ]
     },
     {
@@ -26,20 +17,20 @@
       "details": [
         "**Score:** 0.117",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +27.4%; volume 4.9x normal; momentum + volume confirmed"
+        "**Why:** 24h +45.2%; volume 3.1x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "EUL",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.117",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +23.9%; volume 3.9x normal; momentum + volume confirmed"
       ]
     },
     {
       "coin": "EVAA",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.109",
-        "**Signals:** 2 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now; 24h +35.0%; volume 3.0x normal; momentum + volume confirmed"
-      ]
-    },
-    {
-      "coin": "PENGU",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -48,7 +39,7 @@
       ]
     },
     {
-      "coin": "RIVER",
+      "coin": "WLFI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -66,26 +57,36 @@
       ]
     },
     {
-      "coin": "MRNAB",
+      "coin": "PENGU",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.083",
+        "**Score:** 0.101",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 11.3x normal; momentum + volume confirmed; real liquidity"
+        "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "WLFI",
+      "coin": "VANA",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.097",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +17.6%; volume 2.0x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "LINK",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** on your watchlist",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "DRV",
+      "coin": "TRUMP",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -105,27 +106,7 @@
       ]
     },
     {
-      "coin": "AERO",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "SKY",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "BTC",
+      "coin": "ETH",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -146,7 +127,7 @@
       ]
     },
     {
-      "coin": "XMR",
+      "coin": "DRV",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -156,7 +137,7 @@
       ]
     },
     {
-      "coin": "NEAR",
+      "coin": "ZEC",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -166,7 +147,27 @@
       ]
     },
     {
-      "coin": "FET",
+      "coin": "APT",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "ILV",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "XPL",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -176,6 +177,6 @@
       ]
     }
   ],
-  "signals": 27,
+  "signals": 26,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
