@@ -1,23 +1,12 @@
 {
-  "timestamp": "2026-12-15T23:11:27+09:00",
+  "timestamp": "2026-12-16T17:43:36+09:00",
   "cards": [
     {
-      "coin": "HYPE",
-      "action": "BUY",
-      "details": [
-        "**Score:** 0.167",
-        "**Signals:** 1 | **DD score:** 0.6",
-        "**Suggested size:** up to 1.0% of portfolio",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "SOL",
+      "coin": "TAO",
       "action": "WATCH",
       "details": [
         "**Score:** 0.147",
         "**Signals:** 1 | **DD score:** 0.45",
-        "**Status:** on your watchlist",
         "**Why:** trending on CoinGecko right now"
       ]
     },
@@ -27,11 +16,21 @@
       "details": [
         "**Score:** 0.117",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +15.4%; volume 5.1x normal; momentum + volume confirmed"
+        "**Why:** 24h +20.7%; volume 5.1x normal; momentum + volume confirmed"
       ]
     },
     {
-      "coin": "STRK",
+      "coin": "BTC",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Status:** already in your holdings",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "HYPE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -40,45 +39,34 @@
       ]
     },
     {
-      "coin": "MEME",
+      "coin": "LIT",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.083",
+        "**Score:** 0.101",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.4x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "CFG",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.2x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "SOXSB",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 15.6x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "BTC",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Status:** already in your holdings",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "PI",
+      "coin": "ARK",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.097",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +26.8%; volume 2.2x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "BASED",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.097",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +22.0%; volume 2.8x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "PNUT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -98,48 +86,29 @@
       ]
     },
     {
-      "coin": "PENGU",
+      "coin": "SOL",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** on your watchlist",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "ETH",
+      "coin": "AVAX",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
-        "**Status:** already in your holdings",
+        "**Status:** on your watchlist",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "NEAR",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "VVV",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "DOT",
+      "coin": "ONDO",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -159,7 +128,7 @@
       ]
     },
     {
-      "coin": "PEARL",
+      "coin": "PI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -169,7 +138,18 @@
       ]
     },
     {
-      "coin": "FRAX",
+      "coin": "LINK",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** on your watchlist",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "LTC",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -179,7 +159,17 @@
       ]
     },
     {
-      "coin": "BTW",
+      "coin": "AKT",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "PENDLE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -194,10 +184,10 @@
       "details": [
         "**Score:** -0.09",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h -52.2%; volume 4.8x normal; real liquidity"
+        "**Why:** 24h -55.9%; volume 6.1x normal; real liquidity"
       ]
     }
   ],
-  "signals": 28,
+  "signals": 27,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
