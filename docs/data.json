@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-17T15:09:42+09:00",
+  "timestamp": "2026-12-17T22:29:45+09:00",
   "cards": [
     {
-      "coin": "LIT",
+      "coin": "VVV",
       "action": "WATCH",
       "details": [
         "**Score:** 0.147",
@@ -21,7 +21,16 @@
       ]
     },
     {
-      "coin": "NOT",
+      "coin": "RSOXL",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.117",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +15.4%; volume 4.2x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "TAO",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -39,7 +48,7 @@
       ]
     },
     {
-      "coin": "PONS",
+      "coin": "ZEC",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -48,21 +57,22 @@
       ]
     },
     {
-      "coin": "GEN",
+      "coin": "NOT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.099",
         "**Signals:** 2 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now; 24h +23.3%; volume 2.5x normal; momentum + volume confirmed"
+        "**Why:** trending on CoinGecko right now; 24h +53.4%; volume 2.1x normal; momentum + volume confirmed"
       ]
     },
     {
-      "coin": "BASED",
+      "coin": "ENA",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.0x normal; momentum + volume confirmed; real liquidity"
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
       ]
     },
     {
@@ -77,18 +87,7 @@
       ]
     },
     {
-      "coin": "LINK",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Status:** on your watchlist",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "PEPE",
+      "coin": "AAVE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -98,7 +97,7 @@
       ]
     },
     {
-      "coin": "SUI",
+      "coin": "GEN",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -108,7 +107,7 @@
       ]
     },
     {
-      "coin": "VVV",
+      "coin": "PI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -118,7 +117,7 @@
       ]
     },
     {
-      "coin": "GRAM",
+      "coin": "PONS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -138,17 +137,18 @@
       ]
     },
     {
-      "coin": "UNI",
+      "coin": "ETH",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** already in your holdings",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "PUMP",
+      "coin": "PEARL",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -163,7 +163,7 @@
       "details": [
         "**Score:** -0.09",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h -19.3%; volume 15.9x normal; real liquidity"
+        "**Why:** 24h -16.4%; volume 15.6x normal; real liquidity"
       ]
     }
   ],
