@@ -1,23 +1,14 @@
 {
-  "timestamp": "2026-12-19T14:29:18+09:00",
+  "timestamp": "2026-12-19T21:33:41+09:00",
   "cards": [
     {
-      "coin": "RIVER",
-      "action": "WATCH",
+      "coin": "MMT",
+      "action": "BUY",
       "details": [
-        "**Score:** 0.147",
-        "**Signals:** 1 | **DD score:** 0.45",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "BTC",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.128",
-        "**Signals:** 1 | **DD score:** 0.3",
-        "**Status:** already in your holdings",
-        "**Why:** trending on CoinGecko right now"
+        "**Score:** 0.159",
+        "**Signals:** 2 | **DD score:** 0.45",
+        "**Suggested size:** up to 1.0% of portfolio",
+        "**Why:** trending on CoinGecko right now; 24h +45.4%; volume 5.0x normal; momentum + volume confirmed"
       ]
     },
     {
@@ -26,11 +17,21 @@
       "details": [
         "**Score:** 0.117",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +16.6%; volume 4.0x normal; momentum + volume confirmed"
+        "**Why:** 24h +17.5%; volume 3.9x normal; momentum + volume confirmed"
       ]
     },
     {
-      "coin": "GALA",
+      "coin": "BTC",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Status:** already in your holdings",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "SUI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -39,73 +40,44 @@
       ]
     },
     {
-      "coin": "MMT",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.097",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +23.0%; volume 2.2x normal; momentum + volume confirmed"
-      ]
-    },
-    {
-      "coin": "AXIS",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.097",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +17.2%; volume 2.2x normal; momentum + volume confirmed"
-      ]
-    },
-    {
-      "coin": "RSOXL",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.4x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "CP",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.6x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "STRK",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "JUP",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
       "coin": "PONS",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "INIT",
+      "coin": "VIRTUAL",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "TAO",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "SOL",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Status:** on your watchlist",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "HYPE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -115,17 +87,18 @@
       ]
     },
     {
-      "coin": "MON",
+      "coin": "ETH",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** already in your holdings",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "PEPE",
+      "coin": "ONDO",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -145,7 +118,7 @@
       ]
     },
     {
-      "coin": "NEAR",
+      "coin": "GALA",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -155,7 +128,7 @@
       ]
     },
     {
-      "coin": "ENA",
+      "coin": "INIT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -165,7 +138,7 @@
       ]
     },
     {
-      "coin": "ALGO",
+      "coin": "PI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -175,17 +148,7 @@
       ]
     },
     {
-      "coin": "BABYDOGE",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "ANTS",
+      "coin": "XTEN",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -195,6 +158,6 @@
       ]
     }
   ],
-  "signals": 28,
+  "signals": 25,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
