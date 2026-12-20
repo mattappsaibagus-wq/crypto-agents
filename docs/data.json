@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T14:20:13+09:00",
+  "timestamp": "2026-12-20T21:39:11+09:00",
   "cards": [
     {
       "coin": "RESOLV",
@@ -8,20 +8,11 @@
         "**Score:** 0.171",
         "**Signals:** 1 | **DD score:** 0.45",
         "**Suggested size:** up to 1.0% of portfolio",
-        "**Why:** 24h +26.5%; volume 3.0x normal; momentum + volume confirmed"
+        "**Why:** 24h +18.3%; volume 5.0x normal; momentum + volume confirmed"
       ]
     },
     {
-      "coin": "VVV",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.147",
-        "**Signals:** 1 | **DD score:** 0.45",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "ANTS",
+      "coin": "NATIX",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -30,7 +21,35 @@
       ]
     },
     {
-      "coin": "JELLYJELLY",
+      "coin": "VET",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "SOL",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Status:** on your watchlist",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "AERO",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "RIVER",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -49,34 +68,7 @@
       ]
     },
     {
-      "coin": "TAO",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "ENA",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "DOT",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "PENDLE",
+      "coin": "PONS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -86,7 +78,7 @@
       ]
     },
     {
-      "coin": "NEAR",
+      "coin": "SKYAI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -96,7 +88,7 @@
       ]
     },
     {
-      "coin": "NOT",
+      "coin": "SPX",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -106,7 +98,18 @@
       ]
     },
     {
-      "coin": "TAC",
+      "coin": "ETH",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** already in your holdings",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "STRK",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -116,7 +119,7 @@
       ]
     },
     {
-      "coin": "INIT",
+      "coin": "USELESS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -126,7 +129,7 @@
       ]
     },
     {
-      "coin": "PEARL",
+      "coin": "EGLD",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -136,7 +139,7 @@
       ]
     },
     {
-      "coin": "XRP",
+      "coin": "ARB",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -146,16 +149,15 @@
       ]
     },
     {
-      "coin": "PEPE",
+      "coin": "MMT",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
+        "**Score:** 0.006",
+        "**Signals:** 2 | **DD score:** 0.1",
+        "**Why:** trending on CoinGecko right now; 24h -30.3%; volume 4.0x normal; real liquidity"
       ]
     }
   ],
-  "signals": 24,
+  "signals": 25,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
