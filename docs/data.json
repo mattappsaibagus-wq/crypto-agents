@@ -1,31 +1,32 @@
 {
-  "timestamp": "2026-12-22T09:50:09+09:00",
+  "timestamp": "2026-12-22T23:23:27+09:00",
   "cards": [
     {
-      "coin": "STRK",
+      "coin": "BTC",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.147",
-        "**Signals:** 1 | **DD score:** 0.45",
+        "**Score:** 0.128",
+        "**Signals:** 1 | **DD score:** 0.3",
+        "**Status:** already in your holdings",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "KAT",
+      "coin": "BMT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.117",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +17.3%; volume 6.1x normal; momentum + volume confirmed"
+        "**Why:** 24h +21.1%; volume 6.2x normal; momentum + volume confirmed"
       ]
     },
     {
-      "coin": "HOME",
+      "coin": "MIRA",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.109",
-        "**Signals:** 2 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now; 24h +107.2%; volume 8.9x normal; momentum + volume confirmed"
+        "**Score:** 0.117",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +36.3%; volume 3.8x normal; momentum + volume confirmed"
       ]
     },
     {
@@ -34,16 +35,6 @@
       "details": [
         "**Score:** 0.101",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "BTC",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Status:** already in your holdings",
         "**Why:** trending on CoinGecko right now"
       ]
     },
@@ -58,25 +49,16 @@
       ]
     },
     {
-      "coin": "GEN",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.097",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +19.6%; volume 2.6x normal; momentum + volume confirmed"
-      ]
-    },
-    {
-      "coin": "DOS",
+      "coin": "SOXSB",
       "action": "WATCH",
       "details": [
         "**Score:** 0.083",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.2x normal; momentum + volume confirmed; real liquidity"
+        "**Why:** volume 7.7x normal; momentum + volume confirmed; real liquidity"
       ]
     },
     {
-      "coin": "BTT",
+      "coin": "INIT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -86,7 +68,7 @@
       ]
     },
     {
-      "coin": "VVV",
+      "coin": "ZEC",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -96,7 +78,17 @@
       ]
     },
     {
-      "coin": "BTW",
+      "coin": "NEAR",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "TAO",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -116,7 +108,7 @@
       ]
     },
     {
-      "coin": "XRP",
+      "coin": "STRK",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -126,7 +118,7 @@
       ]
     },
     {
-      "coin": "PENDLE",
+      "coin": "ENA",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -136,7 +128,7 @@
       ]
     },
     {
-      "coin": "INJ",
+      "coin": "GEN",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -146,7 +138,7 @@
       ]
     },
     {
-      "coin": "DOGE",
+      "coin": "RENDER",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -156,7 +148,7 @@
       ]
     },
     {
-      "coin": "SUI",
+      "coin": "SKYAI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -166,16 +158,45 @@
       ]
     },
     {
-      "coin": "SHIB",
+      "coin": "BTW",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "AVAX",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Status:** on your watchlist",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "HOME",
+      "action": "AVOID",
+      "details": [
+        "**Score:** -0.09",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h -18.1%; volume 6.6x normal; real liquidity"
+      ]
+    },
+    {
+      "coin": "KAT",
+      "action": "AVOID",
+      "details": [
+        "**Score:** -0.09",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h -26.9%; volume 3.4x normal; real liquidity"
       ]
     }
   ],
-  "signals": 27,
+  "signals": 28,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
