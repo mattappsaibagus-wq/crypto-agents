@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-22T00:49:44+09:00",
+  "timestamp": "2026-12-22T09:50:09+09:00",
   "cards": [
     {
-      "coin": "TAO",
+      "coin": "STRK",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.128",
-        "**Signals:** 1 | **DD score:** 0.3",
+        "**Score:** 0.147",
+        "**Signals:** 1 | **DD score:** 0.45",
         "**Why:** trending on CoinGecko right now"
       ]
     },
@@ -16,7 +16,7 @@
       "details": [
         "**Score:** 0.117",
         "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h +26.8%; volume 4.6x normal; momentum + volume confirmed"
+        "**Why:** 24h +17.3%; volume 6.1x normal; momentum + volume confirmed"
       ]
     },
     {
@@ -25,7 +25,7 @@
       "details": [
         "**Score:** 0.109",
         "**Signals:** 2 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now; 24h +136.4%; volume 4.0x normal; momentum + volume confirmed"
+        "**Why:** trending on CoinGecko right now; 24h +107.2%; volume 8.9x normal; momentum + volume confirmed"
       ]
     },
     {
@@ -48,37 +48,35 @@
       ]
     },
     {
-      "coin": "ETH",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Status:** already in your holdings",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "SUI",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.101",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
       "coin": "SOL",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
         "**Status:** on your watchlist",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
         "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "STRK",
+      "coin": "GEN",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.097",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +19.6%; volume 2.6x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "DOS",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.083",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** volume 3.2x normal; momentum + volume confirmed; real liquidity"
+      ]
+    },
+    {
+      "coin": "BTT",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -88,7 +86,7 @@
       ]
     },
     {
-      "coin": "NEAR",
+      "coin": "VVV",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -98,7 +96,7 @@
       ]
     },
     {
-      "coin": "PONS",
+      "coin": "BTW",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -118,7 +116,7 @@
       ]
     },
     {
-      "coin": "ZEC",
+      "coin": "XRP",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -128,7 +126,7 @@
       ]
     },
     {
-      "coin": "FET",
+      "coin": "PENDLE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -138,7 +136,7 @@
       ]
     },
     {
-      "coin": "MORPHO",
+      "coin": "INJ",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -148,7 +146,7 @@
       ]
     },
     {
-      "coin": "CAKE",
+      "coin": "DOGE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -158,15 +156,26 @@
       ]
     },
     {
-      "coin": "RESOLV",
-      "action": "AVOID",
+      "coin": "SUI",
+      "action": "WATCH",
       "details": [
-        "**Score:** -0.09",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** 24h -23.0%; volume 6.8x normal; real liquidity"
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
+      ]
+    },
+    {
+      "coin": "SHIB",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.077",
+        "**Signals:** 1 | **DD score:** n/a",
+        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
+        "**Why:** trending on CoinGecko right now"
       ]
     }
   ],
-  "signals": 26,
+  "signals": 27,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
