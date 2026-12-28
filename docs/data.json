@@ -1,12 +1,31 @@
 {
-  "timestamp": "2026-12-28T15:59:29+09:00",
+  "timestamp": "2026-12-29T07:45:00+09:00",
   "cards": [
     {
-      "coin": "POL",
+      "coin": "HOME",
+      "action": "BUY",
+      "details": [
+        "**Score:** 0.171",
+        "**Signals:** 1 | **DD score:** 0.45",
+        "**Suggested size:** up to 1.0% of portfolio",
+        "**Why:** 24h +55.7%; volume 3.7x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "BANK",
       "action": "WATCH",
       "details": [
-        "**Score:** 0.128",
-        "**Signals:** 1 | **DD score:** 0.3",
+        "**Score:** 0.117",
+        "**Signals:** 1 | **DD score:** 0.1",
+        "**Why:** 24h +38.6%; volume 4.8x normal; momentum + volume confirmed"
+      ]
+    },
+    {
+      "coin": "MAGMA",
+      "action": "WATCH",
+      "details": [
+        "**Score:** 0.101",
+        "**Signals:** 1 | **DD score:** 0.1",
         "**Why:** trending on CoinGecko right now"
       ]
     },
@@ -30,7 +49,7 @@
       ]
     },
     {
-      "coin": "XRP",
+      "coin": "PUMP",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -39,7 +58,7 @@
       ]
     },
     {
-      "coin": "AERO",
+      "coin": "ANTS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -48,7 +67,7 @@
       ]
     },
     {
-      "coin": "ONDO",
+      "coin": "NEAR",
       "action": "WATCH",
       "details": [
         "**Score:** 0.101",
@@ -57,25 +76,7 @@
       ]
     },
     {
-      "coin": "SAHARA",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 3.3x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "THE",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.083",
-        "**Signals:** 1 | **DD score:** 0.1",
-        "**Why:** volume 5.0x normal; momentum + volume confirmed; real liquidity"
-      ]
-    },
-    {
-      "coin": "SUI",
+      "coin": "FET",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -85,7 +86,7 @@
       ]
     },
     {
-      "coin": "ZRO",
+      "coin": "STRK",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -95,7 +96,7 @@
       ]
     },
     {
-      "coin": "TAO",
+      "coin": "PEARL",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -105,7 +106,7 @@
       ]
     },
     {
-      "coin": "GRAM",
+      "coin": "HYPE",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -115,27 +116,7 @@
       ]
     },
     {
-      "coin": "UNI",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "GEOD",
-      "action": "WATCH",
-      "details": [
-        "**Score:** 0.077",
-        "**Signals:** 1 | **DD score:** n/a",
-        "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** trending on CoinGecko right now"
-      ]
-    },
-    {
-      "coin": "USDT",
+      "coin": "KAS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -156,7 +137,7 @@
       ]
     },
     {
-      "coin": "ICP",
+      "coin": "PI",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
@@ -166,26 +147,26 @@
       ]
     },
     {
-      "coin": "TRUST",
+      "coin": "GRASS",
       "action": "WATCH",
       "details": [
         "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** volume/mcap 0.37 (>0.3); 24h momentum +21.2%; ranked #759"
+        "**Why:** trending on CoinGecko right now"
       ]
     },
     {
-      "coin": "BIGTIME",
-      "action": "AVOID",
+      "coin": "QNT",
+      "action": "WATCH",
       "details": [
-        "**Score:** -0.052",
+        "**Score:** 0.077",
         "**Signals:** 1 | **DD score:** n/a",
         "**Flag:** \u26a0 due diligence not yet run on this coin \u2014 treat as provisional",
-        "**Why:** 24h -19.6%; volume 3.0x normal; real liquidity"
+        "**Why:** trending on CoinGecko right now"
       ]
     }
   ],
-  "signals": 27,
+  "signals": 25,
   "workflow_url": "https://github.com/mattappsaibagus-wq/crypto-agents/actions/workflows/scan.yml"
 }
